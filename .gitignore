@@ -1,0 +1,10 @@
+# OS / editor files
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+
+# Local material kept out of the repository (raw data, archives)
+_archive/
+*.cr2
+*.CR2
